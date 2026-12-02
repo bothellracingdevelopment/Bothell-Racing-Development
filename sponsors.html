@@ -1,22 +1,21 @@
 <!--Sponsor Page-->
-
 <!DOCTYPE html>
 <html>
     <head>
         <!--Tab Name-->
         <title>Sponsors | Bothell Racing Development</title>
         <meta charset="utf-8" />
-	    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-	    <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
 
         <!--Fav Icon-->
         <link rel="icon" href="assets/BRDLogoSquare.png" type="image/png"/>
 
-	    <!--Link the CSS File-->
-	    <link rel="stylesheet" href="style.css" />
+        <!--Link the CSS File-->
+        <link rel="stylesheet" href="style.css" />
 
-	    <!--Link the JavaScript File-->
-	    <script src="script.js" defer></script>
+        <!--Link the JavaScript File-->
+        <script src="script.js" defer></script>
 
         <!--Link Font Awesome (for Footer Social Media Logos)-->
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -48,7 +47,7 @@
         <meta name="twitter:image:height" content="315">
     </head>
 
-    <body>
+    <body class="sponsors-page">
         <!--Max Width Container (Prevents Website Content From Getting "Stretched" On Widescreen Devices)-->
         <div class="maxWidth">
             <!--Nav Bar-->
@@ -72,17 +71,41 @@
                     <div class="underline"></div>
                     <p>Bothell Racing Development is building UWB's first Formula SAE car from the ground up, and we're looking for industry partners who want to make a real impact. Whether you can support us with funding, parts, machining, or connections, your contribution directly accelerates our engineering, testing, and competition efforts. If you're interested in getting involved, please fill out the form below, we'd love to explore how we can work together.</p>
                 </div>
-    
-                <br>
-                <br>
 
                 <!--Sponsor Form-->
                 <div class="embedSection">
                     <h1 class="embedHeader">Partner With Bothell Racing Development</h1>
-                    <br>
-                    <!--Google Form Embed-->
-                    <iframe class="sponsorForm" width="900" height="500" src="https://docs.google.com/forms/d/e/1FAIpQLSesqqqP3BsZPypPeyuf3KdITOoepF4BJdpzTmOdFKlHGKCOhA/viewform"></iframe>
+                    <a class="donation-btn"
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSesqqqP3BsZPypPeyuf3KdITOoepF4BJdpzTmOdFKlHGKCOhA/viewform"
+                        target="_blank"
+                        rel="noopener noreferrer">Donate Here →</a>
+                    <!--<iframe class="sponsorForm" width="900" height="500" src="https://docs.google.com/forms/d/e/1FAIpQLSesqqqP3BsZPypPeyuf3KdITOoepF4BJdpzTmOdFKlHGKCOhA/viewform"></iframe>-->
                 </div>
+
+                <!-- Sponsors Section -->
+                <section class="sponsorsSection">
+                    <h1>Our Sponsors</h1>
+                    <div class="underline"></div>
+                    <p>We are grateful for the support of our sponsors who help make our Formula SAE journey possible.</p>
+
+                    <div class="sponsorsGrid">
+                        <div class="sponsorLogo">
+                            <img src="ansyslogo.png" alt="ANSYS sponsor logo">
+                        </div>
+
+                        <div class="sponsorLogo">
+                            <img src="Garagium+Logo.webp" alt="Garagium sponsor logo">
+                        </div>
+
+                        <div class="sponsorLogo">
+                            <img src="vi-grade.png" alt="VI-grade sponsor logo">
+                        </div>
+
+                        <div class="sponsorLogo">
+                            <img src="SolidWorks-Logo.png" alt="SolidWorks sponsor logo">
+                        </div>
+                    </div>
+                </section>
             </div>
 
             <!--Footer-->
@@ -90,13 +113,13 @@
                 <!--Social Media Links-->
                 <p>
                     <!--Instagram-->
-                    <a href="https://www.instagram.com/uwb.brd/?hl=en" target="_blank"><i class="fa fa-instagram"></i></a>
-                    
+                    <a href="https://www.instagram.com/uwb.brd/?hl=en" target="_blank" rel="noopener noreferrer"><i class="fa fa-instagram"></i></a>
+
                     <!--LinkedIn-->
-                    <a href="https://www.linkedin.com/in/bothell-racing-development-b89766392/" target="_blank"><i class="fa fa-linkedin-square"></i></a>
-                    
+                    <a href="https://www.linkedin.com/in/bothell-racing-development-b89766392/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin-square"></i></a>
+
                     <!--Email-->
-                    <a href="mailto:BRD@uw.edu" target="_blank"><i class="fa fa-envelope-o"></i></a>
+                    <a href="mailto:BRD@uw.edu"><i class="fa fa-envelope-o"></i></a>
                 </p>
 
                 <br>
@@ -106,7 +129,7 @@
 
                 <!--Copyright Statement for Mobile (Splits Onto Three Lines)-->
                 <div class="copyrightMobile">
-                    <p>&copy; <script>document.write(new Date().getFullYear())</script> Bothell Racing Development.
+                    <p>&copy; <script>document.write(new Date().getFullYear())</script> Bothell Racing Development.</p>
                     <p>All rights reserved.</p>
                     <p>Bothell, WA.</p>
                 </div>
